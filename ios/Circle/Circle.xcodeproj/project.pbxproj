@@ -1,0 +1,814 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BF0000000000000000000001 /* CircleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000001 /* CircleApp.swift */; };
+		BF0000000000000000000002 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000002 /* AppRootView.swift */; };
+		BF0000000000000000000003 /* AppDesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000003 /* AppDesignSystem.swift */; };
+		BF0000000000000000000004 /* FamilyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000004 /* FamilyModels.swift */; };
+		BF0000000000000000000005 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000005 /* Formatters.swift */; };
+		BF0000000000000000000006 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000006 /* SessionStore.swift */; };
+		BF0000000000000000000007 /* SupabaseEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000007 /* SupabaseEnvironment.swift */; };
+		BF0000000000000000000008 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000008 /* HealthKitManager.swift */; };
+		BF0000000000000000000009 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000009 /* HomeView.swift */; };
+		BF0000000000000000000010 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000010 /* HomeViewModel.swift */; };
+		BF0000000000000000000011 /* PersonDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000011 /* PersonDetailView.swift */; };
+		BF0000000000000000000012 /* MyHealthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000012 /* MyHealthView.swift */; };
+		BF0000000000000000000013 /* JourneyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000013 /* JourneyView.swift */; };
+		BF0000000000000000000014 /* RecordsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000014 /* RecordsView.swift */; };
+		BF0000000000000000000015 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000015 /* SettingsView.swift */; };
+		BF0000000000000000000016 /* AddSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000016 /* AddSheetView.swift */; };
+		BF0000000000000000000017 /* HealthKitPermissionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000018 /* HealthKitPermissionState.swift */; };
+		BF0000000000000000000018 /* HealthKitTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000019 /* HealthKitTypes.swift */; };
+		BF0000000000000000000019 /* HealthKitAggregator.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000020 /* HealthKitAggregator.swift */; };
+		BF0000000000000000000020 /* DailyHealthSnapshotRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000021 /* DailyHealthSnapshotRepository.swift */; };
+		BF0000000000000000000021 /* HealthConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000022 /* HealthConnectionView.swift */; };
+		BF0000000000000000000022 /* HealthSyncViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000023 /* HealthSyncViewModel.swift */; };
+		BF0000000000000000000023 /* HealthKitAggregatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000025 /* HealthKitAggregatorTests.swift */; };
+		BF0000000000000000000024 /* CircleComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000027 /* CircleComponents.swift */; };
+		BF0000000000000000000025 /* CircleIconName.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000028 /* CircleIconName.swift */; };
+		BF0000000000000000000026 /* CircleIconShapes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000029 /* CircleIconShapes.swift */; };
+		BF0000000000000000000027 /* CircleIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000030 /* CircleIcon.swift */; };
+		BF0000000000000000000028 /* CircleIconView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000031 /* CircleIconView.swift */; };
+		BF0000000000000000000029 /* CircleChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000032 /* CircleChatView.swift */; };
+		BF0000000000000000000030 /* MedicalRecordAIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000033 /* MedicalRecordAIModels.swift */; };
+		BF0000000000000000000031 /* MedicalRecordIngestionProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000034 /* MedicalRecordIngestionProviding.swift */; };
+		BF0000000000000000000032 /* MedicalRecordIngestionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000035 /* MedicalRecordIngestionService.swift */; };
+		BF0000000000000000000033 /* MedicalRecordRAGProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000036 /* MedicalRecordRAGProviding.swift */; };
+		BF0000000000000000000034 /* MedicalRecordRAGService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000037 /* MedicalRecordRAGService.swift */; };
+		BF0000000000000000000035 /* MedicalRecordRAGMockService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000038 /* MedicalRecordRAGMockService.swift */; };
+		BF0000000000000000000036 /* MedicalRecordSignedURLProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000039 /* MedicalRecordSignedURLProviding.swift */; };
+		BF0000000000000000000037 /* AskRecordsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000040 /* AskRecordsView.swift */; };
+		BF0000000000000000000038 /* AskRecordsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000041 /* AskRecordsViewModel.swift */; };
+		BF0000000000000000000039 /* RecordScopePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000042 /* RecordScopePicker.swift */; };
+		BF0000000000000000000040 /* RecordCitationCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000043 /* RecordCitationCard.swift */; };
+		BF0000000000000000000041 /* RecordAnswerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000044 /* RecordAnswerView.swift */; };
+		BF0000000000000000000042 /* RecordProcessingStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000045 /* RecordProcessingStateView.swift */; };
+		BF0000000000000000000043 /* RecordComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000046 /* RecordComparisonView.swift */; };
+		BF0000000000000000000044 /* MedicalRecordViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000047 /* MedicalRecordViewer.swift */; };
+		BF0000000000000000000045 /* AccountHouseholdSharingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000048 /* AccountHouseholdSharingTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CP0000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = PJ0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = TG0000000000000000000001;
+			remoteInfo = Circle;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FF0000000000000000000001 /* CircleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleApp.swift; sourceTree = "<group>"; };
+		FF0000000000000000000002 /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000003 /* AppDesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDesignSystem.swift; sourceTree = "<group>"; };
+		FF0000000000000000000004 /* FamilyModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FamilyModels.swift; sourceTree = "<group>"; };
+		FF0000000000000000000005 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		FF0000000000000000000006 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		FF0000000000000000000007 /* SupabaseEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseEnvironment.swift; sourceTree = "<group>"; };
+		FF0000000000000000000008 /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		FF0000000000000000000009 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000010 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		FF0000000000000000000011 /* PersonDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonDetailView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000012 /* MyHealthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyHealthView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000013 /* JourneyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JourneyView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000014 /* RecordsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000015 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000016 /* AddSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSheetView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000017 /* Circle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Circle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF0000000000000000000018 /* HealthKitPermissionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitPermissionState.swift; sourceTree = "<group>"; };
+		FF0000000000000000000019 /* HealthKitTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitTypes.swift; sourceTree = "<group>"; };
+		FF0000000000000000000020 /* HealthKitAggregator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitAggregator.swift; sourceTree = "<group>"; };
+		FF0000000000000000000021 /* DailyHealthSnapshotRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyHealthSnapshotRepository.swift; sourceTree = "<group>"; };
+		FF0000000000000000000022 /* HealthConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthConnectionView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000023 /* HealthSyncViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSyncViewModel.swift; sourceTree = "<group>"; };
+		FF0000000000000000000024 /* CircleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CircleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF0000000000000000000025 /* HealthKitAggregatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitAggregatorTests.swift; sourceTree = "<group>"; };
+		FF0000000000000000000026 /* Circle.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Circle.entitlements; sourceTree = "<group>"; };
+		FF0000000000000000000027 /* CircleComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleComponents.swift; sourceTree = "<group>"; };
+		FF0000000000000000000028 /* CircleIconName.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleIconName.swift; sourceTree = "<group>"; };
+		FF0000000000000000000029 /* CircleIconShapes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleIconShapes.swift; sourceTree = "<group>"; };
+		FF0000000000000000000030 /* CircleIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleIcon.swift; sourceTree = "<group>"; };
+		FF0000000000000000000031 /* CircleIconView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleIconView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000032 /* CircleChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleChatView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000033 /* MedicalRecordAIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicalRecordAIModels.swift; sourceTree = "<group>"; };
+		FF0000000000000000000034 /* MedicalRecordIngestionProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicalRecordIngestionProviding.swift; sourceTree = "<group>"; };
+		FF0000000000000000000035 /* MedicalRecordIngestionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicalRecordIngestionService.swift; sourceTree = "<group>"; };
+		FF0000000000000000000036 /* MedicalRecordRAGProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicalRecordRAGProviding.swift; sourceTree = "<group>"; };
+		FF0000000000000000000037 /* MedicalRecordRAGService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicalRecordRAGService.swift; sourceTree = "<group>"; };
+		FF0000000000000000000038 /* MedicalRecordRAGMockService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicalRecordRAGMockService.swift; sourceTree = "<group>"; };
+		FF0000000000000000000039 /* MedicalRecordSignedURLProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicalRecordSignedURLProviding.swift; sourceTree = "<group>"; };
+		FF0000000000000000000040 /* AskRecordsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskRecordsView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000041 /* AskRecordsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskRecordsViewModel.swift; sourceTree = "<group>"; };
+		FF0000000000000000000042 /* RecordScopePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordScopePicker.swift; sourceTree = "<group>"; };
+		FF0000000000000000000043 /* RecordCitationCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordCitationCard.swift; sourceTree = "<group>"; };
+		FF0000000000000000000044 /* RecordAnswerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordAnswerView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000045 /* RecordProcessingStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordProcessingStateView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000046 /* RecordComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordComparisonView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000047 /* MedicalRecordViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicalRecordViewer.swift; sourceTree = "<group>"; };
+		FF0000000000000000000048 /* AccountHouseholdSharingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountHouseholdSharingTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		PH0000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		PH0000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GR0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				GR0000000000000000000003 /* Circle */,
+				GR0000000000000000000021 /* CircleTests */,
+				GR0000000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000017 /* Circle.app */,
+				FF0000000000000000000024 /* CircleTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000003 /* Circle */ = {
+			isa = PBXGroup;
+			children = (
+				GR0000000000000000000004 /* App */,
+				GR0000000000000000000005 /* Core */,
+				GR0000000000000000000011 /* Features */,
+				FF0000000000000000000026 /* Circle.entitlements */,
+			);
+			path = Circle;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000001 /* CircleApp.swift */,
+				FF0000000000000000000002 /* AppRootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000005 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				GR0000000000000000000006 /* Auth */,
+				GR0000000000000000000007 /* Supabase */,
+				GR0000000000000000000008 /* HealthKit */,
+				GR0000000000000000000025 /* RecordsAI */,
+				GR0000000000000000000009 /* DesignSystem */,
+				GR0000000000000000000010 /* Models */,
+				GR0000000000000000000020 /* Repositories */,
+				GR0000000000000000000019 /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000006 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000006 /* SessionStore.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000007 /* Supabase */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000007 /* SupabaseEnvironment.swift */,
+			);
+			path = Supabase;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000008 /* HealthKit */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000008 /* HealthKitManager.swift */,
+				FF0000000000000000000018 /* HealthKitPermissionState.swift */,
+				FF0000000000000000000019 /* HealthKitTypes.swift */,
+				FF0000000000000000000020 /* HealthKitAggregator.swift */,
+			);
+			path = HealthKit;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000025 /* RecordsAI */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000033 /* MedicalRecordAIModels.swift */,
+				FF0000000000000000000034 /* MedicalRecordIngestionProviding.swift */,
+				FF0000000000000000000035 /* MedicalRecordIngestionService.swift */,
+				FF0000000000000000000036 /* MedicalRecordRAGProviding.swift */,
+				FF0000000000000000000037 /* MedicalRecordRAGService.swift */,
+				FF0000000000000000000038 /* MedicalRecordRAGMockService.swift */,
+				FF0000000000000000000039 /* MedicalRecordSignedURLProviding.swift */,
+			);
+			path = RecordsAI;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000020 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000021 /* DailyHealthSnapshotRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000009 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000003 /* AppDesignSystem.swift */,
+				FF0000000000000000000027 /* CircleComponents.swift */,
+				GR0000000000000000000022 /* Icons */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000022 /* Icons */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000028 /* CircleIconName.swift */,
+				FF0000000000000000000030 /* CircleIcon.swift */,
+				FF0000000000000000000031 /* CircleIconView.swift */,
+				GR0000000000000000000023 /* IconShapes */,
+			);
+			path = Icons;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000023 /* IconShapes */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000029 /* CircleIconShapes.swift */,
+			);
+			path = IconShapes;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000010 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000004 /* FamilyModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000019 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000005 /* Formatters.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000011 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				GR0000000000000000000012 /* Home */,
+				GR0000000000000000000013 /* PersonDetail */,
+				GR0000000000000000000014 /* MyHealth */,
+				GR0000000000000000000015 /* Journey */,
+				GR0000000000000000000016 /* Records */,
+				GR0000000000000000000017 /* Settings */,
+				GR0000000000000000000018 /* Add */,
+				GR0000000000000000000024 /* CircleAI */,
+				GR0000000000000000000026 /* RecordsAI */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000024 /* CircleAI */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000032 /* CircleChatView.swift */,
+			);
+			path = CircleAI;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000026 /* RecordsAI */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000040 /* AskRecordsView.swift */,
+				FF0000000000000000000041 /* AskRecordsViewModel.swift */,
+				FF0000000000000000000042 /* RecordScopePicker.swift */,
+				FF0000000000000000000043 /* RecordCitationCard.swift */,
+				FF0000000000000000000044 /* RecordAnswerView.swift */,
+				FF0000000000000000000045 /* RecordProcessingStateView.swift */,
+				FF0000000000000000000046 /* RecordComparisonView.swift */,
+				FF0000000000000000000047 /* MedicalRecordViewer.swift */,
+			);
+			path = RecordsAI;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000012 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000009 /* HomeView.swift */,
+				FF0000000000000000000010 /* HomeViewModel.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000013 /* PersonDetail */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000011 /* PersonDetailView.swift */,
+			);
+			path = PersonDetail;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000014 /* MyHealth */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000012 /* MyHealthView.swift */,
+				FF0000000000000000000022 /* HealthConnectionView.swift */,
+				FF0000000000000000000023 /* HealthSyncViewModel.swift */,
+			);
+			path = MyHealth;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000015 /* Journey */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000013 /* JourneyView.swift */,
+			);
+			path = Journey;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000016 /* Records */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000014 /* RecordsView.swift */,
+			);
+			path = Records;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000017 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000015 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000018 /* Add */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000016 /* AddSheetView.swift */,
+			);
+			path = Add;
+			sourceTree = "<group>";
+		};
+		GR0000000000000000000021 /* CircleTests */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000025 /* HealthKitAggregatorTests.swift */,
+				FF0000000000000000000048 /* AccountHouseholdSharingTests.swift */,
+			);
+			path = CircleTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TG0000000000000000000001 /* Circle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000000000000000000002 /* Build configuration list for PBXNativeTarget "Circle" */;
+			buildPhases = (
+				PH0000000000000000000002 /* Sources */,
+				PH0000000000000000000001 /* Frameworks */,
+				PH0000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Circle;
+			productName = Circle;
+			productReference = FF0000000000000000000017 /* Circle.app */;
+			productType = "com.apple.product-type.application";
+		};
+		TG0000000000000000000002 /* CircleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CL0000000000000000000003 /* Build configuration list for PBXNativeTarget "CircleTests" */;
+			buildPhases = (
+				PH0000000000000000000004 /* Sources */,
+				PH0000000000000000000005 /* Frameworks */,
+				PH0000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				TD0000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = CircleTests;
+			productName = CircleTests;
+			productReference = FF0000000000000000000024 /* CircleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PJ0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					TG0000000000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					TG0000000000000000000002 = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = TG0000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = CL0000000000000000000001 /* Build configuration list for PBXProject "Circle" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GR0000000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = GR0000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TG0000000000000000000001 /* Circle */,
+				TG0000000000000000000002 /* CircleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		PH0000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		PH0000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		PH0000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000001 /* CircleApp.swift in Sources */,
+				BF0000000000000000000002 /* AppRootView.swift in Sources */,
+				BF0000000000000000000003 /* AppDesignSystem.swift in Sources */,
+				BF0000000000000000000024 /* CircleComponents.swift in Sources */,
+				BF0000000000000000000025 /* CircleIconName.swift in Sources */,
+				BF0000000000000000000026 /* CircleIconShapes.swift in Sources */,
+				BF0000000000000000000027 /* CircleIcon.swift in Sources */,
+				BF0000000000000000000028 /* CircleIconView.swift in Sources */,
+				BF0000000000000000000004 /* FamilyModels.swift in Sources */,
+				BF0000000000000000000005 /* Formatters.swift in Sources */,
+				BF0000000000000000000006 /* SessionStore.swift in Sources */,
+				BF0000000000000000000007 /* SupabaseEnvironment.swift in Sources */,
+				BF0000000000000000000008 /* HealthKitManager.swift in Sources */,
+				BF0000000000000000000017 /* HealthKitPermissionState.swift in Sources */,
+				BF0000000000000000000018 /* HealthKitTypes.swift in Sources */,
+				BF0000000000000000000019 /* HealthKitAggregator.swift in Sources */,
+				BF0000000000000000000020 /* DailyHealthSnapshotRepository.swift in Sources */,
+				BF0000000000000000000030 /* MedicalRecordAIModels.swift in Sources */,
+				BF0000000000000000000031 /* MedicalRecordIngestionProviding.swift in Sources */,
+				BF0000000000000000000032 /* MedicalRecordIngestionService.swift in Sources */,
+				BF0000000000000000000033 /* MedicalRecordRAGProviding.swift in Sources */,
+				BF0000000000000000000034 /* MedicalRecordRAGService.swift in Sources */,
+				BF0000000000000000000035 /* MedicalRecordRAGMockService.swift in Sources */,
+				BF0000000000000000000036 /* MedicalRecordSignedURLProviding.swift in Sources */,
+				BF0000000000000000000009 /* HomeView.swift in Sources */,
+				BF0000000000000000000010 /* HomeViewModel.swift in Sources */,
+				BF0000000000000000000011 /* PersonDetailView.swift in Sources */,
+				BF0000000000000000000012 /* MyHealthView.swift in Sources */,
+				BF0000000000000000000021 /* HealthConnectionView.swift in Sources */,
+				BF0000000000000000000022 /* HealthSyncViewModel.swift in Sources */,
+				BF0000000000000000000013 /* JourneyView.swift in Sources */,
+				BF0000000000000000000014 /* RecordsView.swift in Sources */,
+				BF0000000000000000000015 /* SettingsView.swift in Sources */,
+				BF0000000000000000000016 /* AddSheetView.swift in Sources */,
+				BF0000000000000000000029 /* CircleChatView.swift in Sources */,
+				BF0000000000000000000037 /* AskRecordsView.swift in Sources */,
+				BF0000000000000000000038 /* AskRecordsViewModel.swift in Sources */,
+				BF0000000000000000000039 /* RecordScopePicker.swift in Sources */,
+				BF0000000000000000000040 /* RecordCitationCard.swift in Sources */,
+				BF0000000000000000000041 /* RecordAnswerView.swift in Sources */,
+				BF0000000000000000000042 /* RecordProcessingStateView.swift in Sources */,
+				BF0000000000000000000043 /* RecordComparisonView.swift in Sources */,
+				BF0000000000000000000044 /* MedicalRecordViewer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		PH0000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000023 /* HealthKitAggregatorTests.swift in Sources */,
+				BF0000000000000000000045 /* AccountHouseholdSharingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		TD0000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = TG0000000000000000000001 /* Circle */;
+			targetProxy = CP0000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BC0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_ENTITLEMENTS = Circle/Circle.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Circle";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Circle can use the camera when you choose to add a medical record.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Circle uses your selected Apple Health data to build your private daily summary and, only with your permission, share it with your family or doctor.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Circle can access photos when you choose to upload a medical record.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swasth.circle;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BC0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_ENTITLEMENTS = Circle/Circle.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Circle";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Circle can use the camera when you choose to add a medical record.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Circle uses your selected Apple Health data to build your private daily summary and, only with your permission, share it with your family or doctor.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Circle can access photos when you choose to upload a medical record.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swasth.circle;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BC0000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swasth.circle.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Circle.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Circle";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.swasth.circle.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Circle.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Circle";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CL0000000000000000000001 /* Build configuration list for PBXProject "Circle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000001 /* Debug */,
+				BC0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CL0000000000000000000002 /* Build configuration list for PBXNativeTarget "Circle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000003 /* Debug */,
+				BC0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CL0000000000000000000003 /* Build configuration list for PBXNativeTarget "CircleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000005 /* Debug */,
+				BC0000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PJ0000000000000000000001 /* Project object */;
+}
